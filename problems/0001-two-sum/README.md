@@ -18,7 +18,7 @@ table (`mod table`):
   Buckets are probed in groups of 16; on x86_64 a group is compared in one SSE2 instruction
   (`_mm_cmpeq_epi8` + `_mm_movemask_epi8`), elsewhere with a portable byte loop.
 - **Slots store indices, not values:** a slot holds the index into `nums`, and the key is
-  read back from `nums`, so each bucket is 4 bytes.
+  read back from `nums`, so a bucket costs 5 bytes (4-byte slot + 1 control byte).
 - **Hash:** multiply by an odd 64-bit constant and fold the halves; the top 7 bits become the tag.
 - **Probing:** triangular steps over a power-of-two number of groups, which visits every
   group. The table is sized for 7/8 load and always keeps one bucket empty, so lookups end.
