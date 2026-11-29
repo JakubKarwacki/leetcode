@@ -1,0 +1,14 @@
+# editors / OS
+.idea/
+.vscode/
+.DS_Store
+
+# build output
+__pycache__/
+*.pyc
+node_modules/
+target/
+bin/
+obj/
+*.out
+*.class
