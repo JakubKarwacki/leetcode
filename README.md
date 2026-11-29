@@ -18,6 +18,7 @@ problems/
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
+| 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | [Rust](problems/0002-add-two-numbers/solution.rs) |
 
 ## License
 
