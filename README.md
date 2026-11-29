@@ -19,6 +19,7 @@ problems/
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
 | 2 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | Medium | [Rust](problems/0002-add-two-numbers/solution.rs) |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [Rust](problems/0003-longest-substring-without-repeating-characters/solution.rs) |
 
 ## License
 
